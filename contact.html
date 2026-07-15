@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Inquiries | Calistos Estates</title>
+  <meta name="description" content="Send an inquiry to Calistos Estates, Tema Community 25 & 26. Book a site visit or ask about pricing and payment plans." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800;9..144,900&family=Work+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="mark">Calistos Estates</span>
+        <span class="sub">by Calistos Oasis · Tema</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="listings.html">Available Homes</a>
+        <a href="about.html">About &amp; Process</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="nav-cta">Book a Site Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&h=700&fit=crop&q=70&auto=format');">
+    <div class="wrap">
+      <span class="eyebrow on-dark">Get in touch</span>
+      <h1>Send an inquiry</h1>
+      <p>Tell us what you're looking for and we'll reply within one business day with availability, pricing, and a site-visit slot.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">Inquiry form</span>
+        <h2 style="margin:10px 0 24px; font-size:clamp(1.5rem,3vw,2rem);">A few details to get started</h2>
+        <form id="inquiry-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input type="text" id="f-name" name="name" placeholder="Ama Serwaa" required />
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone number</label>
+              <input type="tel" id="f-phone" name="phone" placeholder="+233 24 000 0000" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-email">Email address</label>
+            <input type="email" id="f-email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-community">Preferred community</label>
+              <select id="f-community" name="community">
+                <option value="">No preference</option>
+                <option value="Community 25">Community 25</option>
+                <option value="Community 26">Community 26</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-beds">Bedrooms</label>
+              <select id="f-beds" name="beds">
+                <option value="">No preference</option>
+                <option value="2">2 bedroom</option>
+                <option value="3">3 bedroom</option>
+                <option value="4">4 bedroom</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-plot">Specific plot code (optional)</label>
+            <input type="text" id="f-plot" name="plot" placeholder="e.g. CE-C25-01" />
+          </div>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Tell us about your budget, timeline, or any questions you have."></textarea>
+          </div>
+          <button type="submit" class="btn btn-clay">Send Inquiry</button>
+          <div class="form-msg" id="form-msg"></div>
+        </form>
+      </div>
+
+      <div>
+        <div class="office-card">
+          <h3>Estate Sales Office</h3>
+          <div class="office-line"><b>Address</b><span>Community 25 Link Road, Tema, Ghana</span></div>
+          <div class="office-line"><b>Phone</b><span>+233 50 925 4523</span></div>
+          <div class="office-line"><b>Email</b><span>>calistosestate.org</span></div>
+          <div class="office-line"><b>Hours</b><span>Mon–Fri 8am–5:30pm · Sat 9am–2pm</span></div>
+        </div>
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=Tema+Community+25,+Ghana&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map showing Tema Community 25, Ghana"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Calistos Estates</h4>
+          <p>A gated residential development across Tema Community 25 and Community 26, Ghana. Titled land, serviced infrastructure, flexible payment plans.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Available Homes</a></li>
+            <li><a href="about.html">About &amp; Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Estate Office</h4>
+          <ul>
+            <li>Community 25 Link Road, Tema</li>
+            <li>+233 50 925 4523</li>
+            <li>info@calistosestate.org</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri: 8:00am – 5:30pm</li>
+            <li>Saturday: 9:00am – 2:00pm</li>
+            <li>Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Calistos Estates — a Calistos Oasis Development company</span>
+        <span>Site imagery is representative of estate homes; individual units may vary.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

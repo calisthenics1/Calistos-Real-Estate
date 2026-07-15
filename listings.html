@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Available Homes | Calistos Estates</title>
+  <meta name="description" content="Browse all 24 available homes at Calistos Estates, Tema Community 25 and 26 — with prices, sizes and locations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800;9..144,900&family=Work+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="mark">Calistos Estates</span>
+        <span class="sub">by Calistos Oasis · Tema</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="listings.html" class="active">Available Homes</a>
+        <a href="about.html">About &amp; Process</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Book a Site Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1499631507243-7290571550ed?w=1600&h=700&fit=crop&q=70&auto=format');">
+    <div class="wrap">
+      <span class="eyebrow on-dark">The full ledger</span>
+      <h1>24 homes across Community 25 &amp; 26</h1>
+      <p>Every plot is numbered the way it's registered on site — filter by community or bedroom count to narrow it down.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="filter-bar">
+        <span class="flabel">Community</span>
+        <button class="chip active" data-group="community" data-value="all">All</button>
+        <button class="chip" data-group="community" data-value="Community 25">Community 25</button>
+        <button class="chip" data-group="community" data-value="Community 26">Community 26</button>
+        <span class="flabel" style="margin-left:18px;">Bedrooms</span>
+        <button class="chip active" data-group="beds" data-value="all">All</button>
+        <button class="chip" data-group="beds" data-value="2">2 bd</button>
+        <button class="chip" data-group="beds" data-value="3">3 bd</button>
+        <button class="chip" data-group="beds" data-value="4">4 bd</button>
+      </div>
+      <p class="results-count" id="results-count">Showing 24 of 24 available homes</p>
+      <div class="ledger-grid" id="listings-grid"><!-- injected by main.js --></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="wrap">
+      <h2>Don't see the right fit yet?</h2>
+      <p style="max-width:520px; margin:0 auto 26px; color:rgba(255,255,255,0.9);">New releases open every quarter as the next phase of Community 26 is serviced. Join the interest list and we'll notify you first.</p>
+      <a class="btn btn-ghost-dark" href="contact.html">Join the Interest List</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Calistos Estates</h4>
+          <p>A gated residential development across Tema Community 25 and Community 26, Ghana. Titled land, serviced infrastructure, flexible payment plans.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Available Homes</a></li>
+            <li><a href="about.html">About &amp; Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Estate Office</h4>
+          <ul>
+            <li>Community 25 Link Road, Tema</li>
+            <li>+233 50 925 4523</li>
+            <li>info@calistosestate.org</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri: 8:00am – 5:30pm</li>
+            <li>Saturday: 9:00am – 2:00pm</li>
+            <li>Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Calistos Estates — a Calistos company</span>
+        <span>Site imagery is representative of estate homes; individual units may vary.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
